@@ -1,8 +1,8 @@
 class Nightmill < Formula
   desc "Command line for nightmill: follow tickets and runs, and decide gates"
   homepage "https://nightmill.io"
-  url "https://github.com/JeremiasEh/nightmill/releases/download/v0.8.0/nightmill-cli-0.8.0.tar.gz"
-  sha256 "6bcee7b610f1f4b0309dbb9c8fe8fde4de8560effc7b4f047f264d32a1624c72"
+  url "https://github.com/JeremiasEh/nightmill/releases/download/v0.9.0/nightmill-cli-0.9.0.tar.gz"
+  sha256 "10d427c365ca1b295d2fe4357864d8513da0c71dc8a5508a4e41fa9426c6c36e"
   license "Apache-2.0"
 
   depends_on "node"
@@ -13,6 +13,6 @@ class Nightmill < Formula
   end
 
   test do
-    assert_equal "0.8.0", shell_output("#{bin}/nightmill --version").strip
+    assert_equal "0.9.0", shell_output("#{bin}/nightmill --version").strip
   end
 end
